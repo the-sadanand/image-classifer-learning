@@ -1,0 +1,15 @@
+
+**pycache**/
+venv/
+.venv/
+env/
+ENV/
+.git
+.env
+!.env.example
+.dockerignore
+docker-compose.override.yml
+cifar-10-batches-py
+
+.vscode/
+cifar-10-python.tar.gz
